@@ -1,0 +1,7 @@
+com\example\taskmanager\payload\response\JwtResponse.class
+com\example\taskmanager\payload\request\SignupRequest.class
+com\example\taskmanager\controller\TaskController$ReorderRequest.class
+com\example\taskmanager\payload\request\LoginRequest.class
+com\example\taskmanager\TaskManagerApplication.class
+com\example\taskmanager\payload\response\MessageResponse.class
+com\example\taskmanager\security\jwt\AuthEntryPointJwt.class

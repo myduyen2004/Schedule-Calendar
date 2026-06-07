@@ -1,0 +1,17 @@
+D:\OJT\backend\src\main\java\com\example\taskmanager\payload\request\LoginRequest.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\payload\request\SignupRequest.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\TaskManagerApplication.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\controller\AuthController.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\controller\TaskController.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\jwt\AuthTokenFilter.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\payload\response\JwtResponse.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\repository\UserRepository.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\services\UserDetailsServiceImpl.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\WebSecurityConfig.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\payload\response\MessageResponse.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\entity\Task.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\entity\User.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\repository\TaskRepository.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\jwt\AuthEntryPointJwt.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\jwt\JwtUtils.java
+D:\OJT\backend\src\main\java\com\example\taskmanager\security\services\UserDetailsImpl.java
